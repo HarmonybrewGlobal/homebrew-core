@@ -147,7 +147,7 @@ class PythonAT314 < Formula
     cflags         = []
     cflags_nodist  = ["-I#{HOMEBREW_PREFIX}/include"]
     ldflags        = ["-lintl"]
-    ldflags_nodist = ["-L#{HOMEBREW_PREFIX}/lib", "-Wl,-rpath,#{HOMEBREW_PREFIX}/lib"]
+    ldflags_nodist = ["-L#{HOMEBREW_PREFIX}/lib", "-Wl,-rpath,#{HOMEBREW_PREFIX}/lib", "-Wl,-z,global"]
     cppflags       = ["-I#{HOMEBREW_PREFIX}/include"]
 
     if OS.mac?
@@ -162,6 +162,7 @@ class PythonAT314 < Formula
       # Avoid linking to libgcc https://mail.python.org/pipermail/python-dev/2012-February/116205.html
       args << "MACOSX_DEPLOYMENT_TARGET=#{MacOS.version}"
     else
+      args << "--enable-shared"
       args << "--with-dbmliborder="
     end
 

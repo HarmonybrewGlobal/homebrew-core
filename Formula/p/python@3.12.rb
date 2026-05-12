@@ -192,12 +192,6 @@ class PythonAT312 < Formula
     rm_f buildpath/"Misc/platform_triplet.c"
     (buildpath/"Misc/platform_triplet.c").write "PLATFORM_TRIPLET=aarch64-linux-musl\n"
 
-    # Disable features that fail to compile on OpenHarmony
-    args += %w[
-      ac_cv_can_raw_fd_frames=no
-      ac_cv_can_raw_join_filters=no
-    ]
-
     system "./configure", *args
     system "make"
 

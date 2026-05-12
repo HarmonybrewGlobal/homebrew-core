@@ -34,11 +34,6 @@ class Cmake < Formula
     sha256 "3ad83e233362c749d1be929f7868e53399c9e2458831ac4ea6ce4c22dd332675"
   end
 
-  patch do
-    url "https://raw.gitcode.com/Harmonybrew/homebrew-core/raw/main/Patches/cmake/0002-disable-linux-tcp-h.patch"
-    sha256 "39ac5b8bb54c4d8af4cb532716e4b7ca335a14b0f84bf4d77839ee8140838767"
-  end
-
   def install
     args = %W[
       --prefix=#{prefix}

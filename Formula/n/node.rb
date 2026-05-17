@@ -13,7 +13,7 @@ class Node < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, arm64_ohos: "8047aecb2bebfb9bc5a770fc11a1c4e8a18fcb345bfd61501682f4e17086f966"
+    sha256 cellar: :any_skip_relocation, arm64_ohos: "07a841063974b8b13ce0cf33718b985e7d0510ab5763388e669bd7538d411ffd"
   end
 
   resource "alpine-rootfs" do

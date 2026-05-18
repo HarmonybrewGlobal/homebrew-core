@@ -110,6 +110,8 @@ class OpenjdkAT21 < Formula
       --enable-headless-only=yes
       --with-toolchain-type=clang
       --host=aarch64-unknown-linux-musl
+      --with-extra-cflags="-XX:-UseCompressedOops -XX:-UseCompressedClassPointers"
+      --with-extra-cxxflags="-XX:-UseCompressedOops -XX:-UseCompressedClassPointers"
     ]
 
     ldflags = ["-Wl,-rpath,#{loader_path.gsub("$", "\\$$")}/server"]

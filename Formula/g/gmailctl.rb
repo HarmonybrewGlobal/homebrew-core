@@ -1,8 +1,8 @@
 class Gmailctl < Formula
   desc "Declarative configuration for Gmail filters"
   homepage "https://github.com/mbrt/gmailctl"
-  url "https://github.com/mbrt/gmailctl/archive/refs/tags/v0.11.0.tar.gz"
-  sha256 "6a299e60cfd5e58a327d2768cb9ce791b87d2e8be5293d29a4f4919d00cca2cf"
+  url "https://github.com/mbrt/gmailctl/archive/refs/tags/v0.12.0.tar.gz"
+  sha256 "30cd3e21e8f150081c79a2f656d43b46550a795ccc9cb7775bb7e68da686ee95"
   license "MIT"
   head "https://github.com/mbrt/gmailctl.git", branch: "master"
 

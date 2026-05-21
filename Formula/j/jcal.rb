@@ -1,8 +1,8 @@
 class Jcal < Formula
   desc "UNIX-cal-like tool to display Jalali calendar"
   homepage "https://savannah.nongnu.org/projects/jcal/"
-  url "https://download.savannah.gnu.org/releases/jcal/jcal-0.4.1.tar.gz"
-  sha256 "e8983ecad029b1007edc98458ad13cd9aa263d4d1cf44a97e0a69ff778900caa"
+  url "https://download.savannah.gnu.org/releases/jcal/jcal-0.6.0.tar.gz"
+  sha256 "9d6c5cbd84df9a747d342134db0c1aab8d80eed6ae03f074cc6cea4147e06bfd"
   license "GPL-3.0-or-later"
 
   livecheck do

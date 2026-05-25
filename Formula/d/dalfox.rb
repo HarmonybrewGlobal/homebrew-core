@@ -1,8 +1,8 @@
 class Dalfox < Formula
   desc "XSS scanner and utility focused on automation"
   homepage "https://dalfox.hahwul.com"
-  url "https://github.com/hahwul/dalfox/archive/refs/tags/v2.13.0.tar.gz"
-  sha256 "f26f24c8e4b0833ea6a8a1cd0cff8c958e16b026dfb66510f1a4e40502533507"
+  url "https://github.com/hahwul/dalfox/archive/refs/tags/v3.0.0.tar.gz"
+  sha256 "277b98f2d2f75380292d8888d0f3e88d87b0a35dcfb510f3be5a17cb4d3a4186"
   license "MIT"
   head "https://github.com/hahwul/dalfox.git", branch: "main"
 

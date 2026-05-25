@@ -1,8 +1,8 @@
 class Mad < Formula
   desc "MPEG audio decoder"
   homepage "https://codeberg.org/tenacityteam/libmad"
-  url "https://codeberg.org/tenacityteam/libmad/releases/download/0.16.4/libmad-0.16.4.tar.gz"
-  sha256 "0f6bfb36c554075494b5fc2c646d08de7364819540f23bab30ae73fa1b5cfe65"
+  url "http://ftp.debian.org/debian/pool/main/libm/libmad/libmad_0.16.4.orig.tar.xz"
+  sha256 "cd4c3aa4bf894c957b9b8662eca109927b43b19adafc4ff67eb5349d29d45198"
   license "GPL-2.0-or-later"
   compatibility_version 1
 

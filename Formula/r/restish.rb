@@ -1,8 +1,8 @@
 class Restish < Formula
   desc "CLI tool for interacting with REST-ish HTTP APIs"
   homepage "https://rest.sh/"
-  url "https://github.com/rest-sh/restish/archive/refs/tags/v0.21.2.tar.gz"
-  sha256 "3686e652193c976a04c96f83ee1a78571509e22169b83f7212a7380b374d24b1"
+  url "https://github.com/rest-sh/restish/archive/refs/tags/v2.0.0.tar.gz"
+  sha256 "01788618eab038bc28f14329d2b177337d7284a82da09de2a47bae08e8eccc6a"
   license "MIT"
   head "https://github.com/rest-sh/restish.git", branch: "main"
 
